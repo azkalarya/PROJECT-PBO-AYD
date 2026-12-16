@@ -13,6 +13,26 @@ public class Product {
         this.stok = stok;
     }
 
+    public int getId_produk() {
+        return id_produk;
+    }
+
+    public String getNama_produk() {
+        return nama_produk;
+    }
+
+    public String getJenis_produk() {
+        return jenis_produk;
+    }
+
+    public double getHarga() {
+        return harga;
+    }
+
+    public int getStok() {
+        return stok;
+    }
+
     public void kurangStok(int jml) {
         if (jml < 0) {
             throw new IllegalArgumentException("Jumlah tidak boleh negatif.");
@@ -33,5 +53,4 @@ public class Product {
     public boolean cekKetersediaan(int jml) {
         return jml > 0 && this.stok >= jml;
     }
-    
 }
